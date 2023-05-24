@@ -45,10 +45,13 @@ Copy dotenv into the root directory:
 Open the dotenv file using a text editor and update the values of:
 
 
-`TWS_USERID: The account name used to log in to TWS / IB Gateway
- TWS_PASSWORD: The password used to log in to TWS / IB Gateway
- VNC_SERVER_PASSWORD
- NGROK_AUTH: Authentication Token for NGROK as needed. (optional)`
+  `TWS_USERID: The account name used to log in to TWS / IB Gateway`
+
+ `TWS_PASSWORD: The password used to log in to TWS / IB Gateway`
+
+ `VNC_SERVER_PASSWORD`
+
+ `NGROK_AUTH: Authentication Token for NGROK as needed. (optional)`
 
 Once these steps are complete, you can run Tbot on Tradingboat Docker using the following command:
 
