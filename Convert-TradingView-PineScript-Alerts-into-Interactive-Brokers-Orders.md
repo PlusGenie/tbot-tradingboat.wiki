@@ -62,7 +62,7 @@ For a detailed installation guide for The docker TraingBoat, please refer to
 The complete source code repositories for the components inside TradingBoat are also available as follows:
 
 * TBOT application: [GitHub - PlusGenie/tbot-tradingboat](https://github.com/PlusGenie/tbot-tradingboat.git) 
-* Customized TVWB (Flask) for TradingBoat: [GitHub - PlusGenie/tradingview-webhooks-bot: a framework for trading with tradingview webhooks!](https://github.com/PlusGenie/tradingview-webhooks-bot) 
+* Customized TVWB (Flask) for TradingBoat: [GitHub - PlusGenie/tradingview-webhooks-bot: Customized TradingView Webhooks Bot](https://github.com/PlusGenie/tradingview-webhooks-bot) 
 
 * PineScript's TBOT library: [PineTradingbotWebhook — Library by AlphaCentauri66367](https://www.tradingview.com/script/xOO4qW1P-PineTradingbotWebhook/) 
 * PineScript examples using the TBOT library: [GitHub - PlusGenie/tbot-pinescripts](https://github.com/PlusGenie/tbot-pinescripts) 
