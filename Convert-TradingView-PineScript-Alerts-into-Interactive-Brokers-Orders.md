@@ -29,7 +29,7 @@ The most straightforward way to test the TBOT application is by integrating it i
 
 TradingBoat is a trading platform that receives orders from TradingView Webhook and places them into IB Gateway or TWS. The platform can use NGROK, Flask(TVWB), Redis, TBOT(ib_insync), and IB Gateway.
 
-When you install the Docker TradingBoat, TBOT is automatically installed as well.
+<span style="background-color: #FFFF00">When you install the Docker TradingBoat, TBOT is automatically installed as well.</span>
 
 ### How to Build Docker
 
