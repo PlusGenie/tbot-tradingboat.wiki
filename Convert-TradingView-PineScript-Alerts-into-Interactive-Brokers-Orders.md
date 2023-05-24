@@ -56,7 +56,7 @@ Once these steps are complete, you can run Tbot on Tradingboat Docker using the 
 
 For a detailed installation guide for The docker TraingBoat, please refer to
 
-[GitHub - PlusGenie/ib-gateway-docker: Converting TradingView PineScript Alerts into Interactive Brokers Orders](https://github.com/PlusGenie/ib-gateway-docker#readme)
+[GitHub - PlusGenie/ib-gateway-docker: Interactive Brokers Gateway Docker](https://github.com/PlusGenie/ib-gateway-docker#readme)
 
 ## References
 The complete source code repositories for the components inside TradingBoat are also available as follows:
